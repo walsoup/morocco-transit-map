@@ -4,6 +4,8 @@ An interactive map of bus and tram lines in the Rabat-Salé-Témara area, plus t
 
 **Live demo:** https://walsoup.github.io/morocco-transit-map/
 
+![Demo: browse lines, open tram T1, switch direction, search stops](docs/assets/demo.gif)
+
 The data comes from OpenStreetMap public transport relations. It is not an official ALSA or STRS dataset, so routes and stops can differ from what actually runs.
 
 ## Coverage
